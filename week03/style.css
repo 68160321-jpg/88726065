@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 1rem;
+}
+
+.site-title {
+  font-size: 2rem;
+  color: #f50000;
+  text-align: center;
+}
+
+.kfc-image {
+  display: block;
+  margin: auto;
+}
+
+/*
+ block คือการจัดเรียงองค์ประกอบในแนวตั้ง 
+ margin คือคำสั่งที่ใช้ในการเว้นระยะห่างขององค์ประกอบต่างๆ
+*/
+
+.menu {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  padding: 16px;
+  margin: 24px 0;
+  background-color: #f50000;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus {
+  color: rgb(225, 255, 0);
+}
+
+.skill-cards {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+
+.skill-card {
+  flex: 1;
+  border: 1px solid #ccc;
+  padding: 20px;
+  text-align: center;
+}

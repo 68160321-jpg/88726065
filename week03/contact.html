@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+</head>
+<body>
+    <main>
+    <h1 style="color: red;">ติดต่อทางเรา</h1>
+    <img src="complaint.jpg" alt="Kfc" width="400" height="200">
+    <form action="#" method="POST">
+      <fieldset>
+        <legend>แบบฟอร์มติดต่อ</legend>
+
+      <label for="name">ชื่อผู้แจ้ง</label>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <input type="text" id="name" name="name" required />
+      <br>
+
+
+      <label for="email">อีเมล</label>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <input type="email" id="email" name="email" required />
+      <br>
+
+
+      <label for="topic">หัวข้อ</label>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <select id="topic" name="topic">
+        <option value="question">สอบถามทั่วไป</option>
+        <option value="complaint">แจ้งปัญหา</option>
+      </select>
+      <br>
+
+
+      <label for="phone">เบอร์โทรศัพท์</label>
+      <input
+       type="tel"
+       id="phone"
+       name="phone"
+       placeholder="0812345678"
+       pattern="0[0-9]{9}"
+       maxlength="10"
+       required
+      />
+      <br>
+
+
+      <label for="message">ข้อความ</label>
+      <br>
+      <textarea id="message" name="message" rows="4" cols="30" required></textarea>
+      <br><br>
+
+       <button type="submit">ส่งข้อความ</button>
+       <button type="button" aria-label="ปิดแบบฟอร์มติดต่อ">×</button>
+       ปุ่มปิด (type="button")
+
+    </fieldset>
+
+  </form>
+</main>
+</body>
+</html>
